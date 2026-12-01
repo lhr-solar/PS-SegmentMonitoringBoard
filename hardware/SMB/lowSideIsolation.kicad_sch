@@ -4986,23 +4986,23 @@
 	)
 	(hierarchical_label "CVSS"
 		(shape bidirectional)
-		(at 95.25 118.11 270)
+		(at 95.25 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "270df6f9-179b-4eb6-ac67-6e590442151f")
 	)
 	(hierarchical_label "CVSS"
 		(shape bidirectional)
-		(at 95.25 100.33 270)
+		(at 95.25 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "7b877157-b2c7-4b55-92be-043a4096ed83")
 	)
@@ -5050,7 +5050,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5141c3c5-a1ff-4807-9247-62fb8da471b1")
-		(property "Reference" "C26"
+		(property "Reference" "C24"
 			(at 174.752 98.044 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5123,7 +5123,7 @@
 		(instances
 			(project "PS-SegmentMonitoringBoard"
 				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69/d92b970b-7f5c-4231-93c3-49a40e55038f"
-					(reference "C26")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -5141,7 +5141,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75260fdc-8f11-4913-a1f6-2d53c7fb63f4")
-		(property "Reference" "R16"
+		(property "Reference" "R18"
 			(at 109.22 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5214,7 +5214,7 @@
 		(instances
 			(project "PS-SegmentMonitoringBoard"
 				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69/d92b970b-7f5c-4231-93c3-49a40e55038f"
-					(reference "R16")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -5230,10 +5230,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "99ca6078-5593-419a-91a2-8cc99ff30a85")
-		(property "Reference" "C25"
-			(at 97.79 114.3062 0)
+		(property "Reference" "C23"
+			(at 88.646 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5244,7 +5243,7 @@
 			)
 		)
 		(property "Value" "220p"
-			(at 97.79 116.8462 0)
+			(at 98.044 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5307,7 +5306,7 @@
 		(instances
 			(project "PS-SegmentMonitoringBoard"
 				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69/d92b970b-7f5c-4231-93c3-49a40e55038f"
-					(reference "C25")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -5325,7 +5324,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9a01355-2c8f-455d-bc46-359e820a7e1f")
-		(property "Reference" "R15"
+		(property "Reference" "R17"
 			(at 109.22 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5398,7 +5397,7 @@
 		(instances
 			(project "PS-SegmentMonitoringBoard"
 				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69/d92b970b-7f5c-4231-93c3-49a40e55038f"
-					(reference "R15")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -5416,7 +5415,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8e2b6a8-291a-4537-bd89-98dbd1ecdb22")
-		(property "Reference" "R14"
+		(property "Reference" "R16"
 			(at 87.63 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5491,7 +5490,7 @@
 		(instances
 			(project "PS-SegmentMonitoringBoard"
 				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69/d92b970b-7f5c-4231-93c3-49a40e55038f"
-					(reference "R14")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -5610,10 +5609,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ffd7136e-951d-42ac-bbc0-af963be3aef9")
-		(property "Reference" "C24"
-			(at 97.79 96.5262 0)
+		(property "Reference" "C22"
+			(at 88.646 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5624,7 +5622,7 @@
 			)
 		)
 		(property "Value" "220p"
-			(at 97.79 99.0662 0)
+			(at 98.298 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5687,7 +5685,7 @@
 		(instances
 			(project "PS-SegmentMonitoringBoard"
 				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69/d92b970b-7f5c-4231-93c3-49a40e55038f"
-					(reference "C24")
+					(reference "C22")
 					(unit 1)
 				)
 			)

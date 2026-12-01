@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 0603L050SLYR
+D Littelfuse 0.5A Resettable Surface Mount Fuse, 6V dc
+K
+F https://m.littelfuse.com/~/media/electronics/datasheets/resettable_ptcs/littelfuse_ptc_lorho_datasheet.pdf.pdf
+$ENDCMP
+#
+#End Doc Library
