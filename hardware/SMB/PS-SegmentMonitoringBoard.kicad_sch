@@ -5367,6 +5367,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 125.73) (xy 111.76 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9afda206-9150-47f1-b2f8-69bed3c82fd2")
+	)
+	(wire
+		(pts
 			(xy 245.11 97.79) (xy 251.46 97.79)
 		)
 		(stroke
@@ -14755,16 +14765,6 @@
 			"8skpWHERody5F4VF3rxY6P33C5PsKudry+52FoTv0f8Aczq0yUrp4K4AAAAASUVORK5CYII="
 		)
 	)
-	(label "TEMP_4"
-		(at 251.46 62.23 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "02fda36d-dc9f-46b0-a3ef-77f3b65d8e63")
-	)
 	(label "V4"
 		(at 39.37 57.15 180)
 		(effects
@@ -14845,15 +14845,15 @@
 		)
 		(uuid "20e3c492-bc61-4fb2-966e-3c1eabe05a82")
 	)
-	(label "TEMP_7"
-		(at 251.46 54.61 180)
+	(label "TEMP_2"
+		(at 251.46 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "275a8349-a5ca-452f-ae96-64062004519a")
+		(uuid "21641e57-59e7-40da-aa08-c00a18cdc198")
 	)
 	(label "CB5"
 		(at 191.77 44.45 0)
@@ -14864,6 +14864,16 @@
 			(justify left bottom)
 		)
 		(uuid "2c244ade-4dcb-4747-8c42-55726efab3fc")
+	)
+	(label "TEMP_5"
+		(at 251.46 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2c93c0a3-fb99-4b27-9259-c4ffd30e557a")
 	)
 	(label "V3_Fused"
 		(at 58.42 82.55 0)
@@ -14905,16 +14915,6 @@
 		)
 		(uuid "3c019055-4529-4dc2-a378-7c37777318e8")
 	)
-	(label "TEMP_2"
-		(at 251.46 67.31 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3cbbbf01-b634-4803-b6ff-330b12175b50")
-	)
 	(label "extraCells"
 		(at 187.96 72.39 0)
 		(effects
@@ -14924,6 +14924,16 @@
 			(justify left bottom)
 		)
 		(uuid "3ff6b4ed-d2e4-470d-a695-1afae3f22f45")
+	)
+	(label "TEMP_6"
+		(at 251.46 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "43c9a4e3-0f93-4512-b10e-554b5d8d87e3")
 	)
 	(label "NTC4"
 		(at 191.77 87.63 0)
@@ -15015,6 +15025,16 @@
 		)
 		(uuid "62ec73ec-5e6b-4862-b648-8d8ab14b9b6d")
 	)
+	(label "TEMP_1"
+		(at 251.46 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "636113e4-c42c-4b0f-a8bb-7bc157d9428d")
+	)
 	(label "V5"
 		(at 46.99 95.25 180)
 		(effects
@@ -15055,7 +15075,7 @@
 		)
 		(uuid "6ca69f4b-ccd1-4778-8798-e6e2ffe4fb59")
 	)
-	(label "TEMP_3"
+	(label "TEMP_4"
 		(at 251.46 64.77 180)
 		(effects
 			(font
@@ -15063,7 +15083,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "844e20d5-d292-43ab-90f9-73f3a6d9e6f9")
+		(uuid "863072c6-ead1-460f-91b2-d35fd3762837")
 	)
 	(label "CB4"
 		(at 191.77 41.91 0)
@@ -15124,16 +15144,6 @@
 			(justify left bottom)
 		)
 		(uuid "92fa1e0b-c9c3-4bb0-b1cd-382623c05898")
-	)
-	(label "TEMP_6"
-		(at 251.46 57.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9362eb85-fbd0-4b6f-8f17-13922d622ed1")
 	)
 	(label "VC2"
 		(at 135.89 77.47 0)
@@ -15265,6 +15275,16 @@
 		)
 		(uuid "aa24ed9a-fbd1-4fae-8a58-be174567b325")
 	)
+	(label "TEMP_0"
+		(at 251.46 54.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ad1d9069-2f03-436b-a0b1-4862ebc20177")
+	)
 	(label "V1"
 		(at 46.99 77.47 180)
 		(effects
@@ -15365,16 +15385,6 @@
 		)
 		(uuid "c21cd717-c4d9-45cd-8a29-be0304083c35")
 	)
-	(label "TEMP_5"
-		(at 251.46 59.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c2675da9-d8f5-4870-b420-ba006c2ed8da")
-	)
 	(label "V7"
 		(at 46.99 100.33 180)
 		(effects
@@ -15394,16 +15404,6 @@
 			(justify left bottom)
 		)
 		(uuid "cea7ecb7-f573-43c2-9ad4-614361c76430")
-	)
-	(label "TEMP_0"
-		(at 251.46 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d26f983c-349d-4b3d-ab95-d978dfdb0b9e")
 	)
 	(label "VC1"
 		(at 135.89 74.93 0)
@@ -15445,6 +15445,16 @@
 		)
 		(uuid "e3a599a9-2675-4656-80ee-4e729f95cfcf")
 	)
+	(label "TEMP_3"
+		(at 251.46 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eebc3f4a-4258-4bc0-b8e0-60d756b4af5c")
+	)
 	(label "VC4"
 		(at 135.89 82.55 0)
 		(effects
@@ -15454,6 +15464,16 @@
 			(justify left bottom)
 		)
 		(uuid "f2dba17d-cb97-4ad6-8bfa-24574d0a09b7")
+	)
+	(label "TEMP_7"
+		(at 251.46 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f3497c68-6b71-4f20-8971-d5b1ba136334")
 	)
 	(label "V4"
 		(at 46.99 92.71 180)
@@ -15484,16 +15504,6 @@
 			(justify left bottom)
 		)
 		(uuid "f9c9afc2-1dfe-417c-a2bc-f9d89853e8a1")
-	)
-	(label "TEMP_1"
-		(at 251.46 69.85 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ff572ff0-cb61-4458-8fa4-6e4abead1d50")
 	)
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
@@ -17012,7 +17022,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
 			(at 242.57 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -18802,7 +18812,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
 			(at 223.52 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -18929,6 +18939,83 @@
 			(project "PS-SegmentMonitoringBoard"
 				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 111.76 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac4ae751-f93d-4f60-afdb-ac5a7bace137")
+		(property "Reference" "#PWR021"
+			(at 111.76 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AVSS"
+			(at 115.824 126.492 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 111.76 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e6c6e7a-bae9-429c-bfb4-5cc2707d2259")
+		)
+		(instances
+			(project "PS-SegmentMonitoringBoard"
+				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -19794,7 +19881,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
 			(at 223.52 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -19843,6 +19930,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -19891,6 +19979,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "AVSS" bidirectional
+			(at 109.22 125.73 0)
+			(uuid "cd03ea18-7002-45c0-b793-3e87bc42e311")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
