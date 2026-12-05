@@ -5151,7 +5151,7 @@
 				)
 			)
 		)
-		(property "Value" "49"
+		(property "Value" "51"
 			(at 109.22 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5334,7 +5334,7 @@
 				)
 			)
 		)
-		(property "Value" "49"
+		(property "Value" "51"
 			(at 109.22 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)

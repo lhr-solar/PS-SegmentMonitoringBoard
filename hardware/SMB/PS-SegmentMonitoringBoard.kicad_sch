@@ -14815,16 +14815,6 @@
 		)
 		(uuid "15f844b7-5a86-40a5-88d2-5570d1530725")
 	)
-	(label "V7"
-		(at 52.07 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1693adb4-addf-405d-b724-f39cb2bcc109")
-	)
 	(label "NTC7"
 		(at 191.77 95.25 0)
 		(effects
@@ -14925,6 +14915,16 @@
 		)
 		(uuid "3ff6b4ed-d2e4-470d-a695-1afae3f22f45")
 	)
+	(label "V7"
+		(at 52.07 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "43a84851-0c6b-4213-baad-f569cc8d37d6")
+	)
 	(label "TEMP_6"
 		(at 251.46 69.85 180)
 		(effects
@@ -14944,16 +14944,6 @@
 			(justify left bottom)
 		)
 		(uuid "4782cd70-9ae9-44c1-8df4-44dbf48a00f7")
-	)
-	(label "V2"
-		(at 52.07 38.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "48b3f808-d0f8-4b7d-a23b-ee1c7b104ecc")
 	)
 	(label "VC5"
 		(at 135.89 85.09 0)
@@ -14984,6 +14974,16 @@
 			(justify left bottom)
 		)
 		(uuid "514b4719-8b64-4836-98fc-f6b3a8d522cf")
+	)
+	(label "V3"
+		(at 52.07 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55295426-38a2-4cff-9f6b-28bd2d4ca743")
 	)
 	(label "V4_Fused"
 		(at 58.42 92.71 0)
@@ -15084,6 +15084,16 @@
 			(justify right bottom)
 		)
 		(uuid "863072c6-ead1-460f-91b2-d35fd3762837")
+	)
+	(label "V2"
+		(at 52.07 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87eece6f-284b-4530-b7eb-9f7a7eba2db9")
 	)
 	(label "CB4"
 		(at 191.77 41.91 0)
@@ -15304,16 +15314,6 @@
 			(justify left bottom)
 		)
 		(uuid "b20e60e5-1c5c-47c1-88d5-046c014fd6f1")
-	)
-	(label "V3"
-		(at 52.07 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b4b87de5-a1fc-42bc-80ab-c9d8d9b1f6bb")
 	)
 	(label "CB7"
 		(at 191.77 49.53 0)
