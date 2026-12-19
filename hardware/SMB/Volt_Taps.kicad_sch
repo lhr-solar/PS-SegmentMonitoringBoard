@@ -322,12 +322,6 @@
 		(uuid "845f07c8-f238-4613-be84-45661fb06445")
 	)
 	(junction
-		(at 49.53 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a1c9a403-2763-4195-9b21-77cb8d9d35ae")
-	)
-	(junction
 		(at 69.85 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -344,6 +338,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d69ce712-9f2d-429d-88fe-9b4591ca4e56")
+	)
+	(junction
+		(at 49.53 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7121111-20d8-48f0-a6a7-272868b5bc27")
 	)
 	(junction
 		(at 49.53 44.45)
@@ -392,15 +392,6 @@
 			(type default)
 		)
 		(uuid "219d194f-14ea-4f57-a2d9-6be855e5ae35")
-	)
-	(bus_entry
-		(at 35.56 82.55)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3904bbc4-494a-447a-9135-3f7f9434af32")
 	)
 	(bus_entry
 		(at 87.63 72.39)
@@ -464,6 +455,15 @@
 			(type default)
 		)
 		(uuid "a6afcffa-eb3b-40ae-a16c-ca5b94b2a6d0")
+	)
+	(bus_entry
+		(at 35.56 82.55)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afa6b607-e3ff-48c4-ac7d-7de7e99d405b")
 	)
 	(bus_entry
 		(at 87.63 67.31)
@@ -687,6 +687,16 @@
 		)
 		(uuid "4889b62d-eb6f-4e74-99c5-01ebd241e026")
 	)
+	(wire
+		(pts
+			(xy 38.1 85.09) (xy 49.53 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fc0de65-6a6e-499c-b8f4-167b34c8de90")
+	)
 	(bus
 		(pts
 			(xy 87.63 72.39) (xy 87.63 77.47)
@@ -816,16 +826,6 @@
 			(type default)
 		)
 		(uuid "9882695c-01f3-46ea-ad15-e64ee8d5a2b5")
-	)
-	(wire
-		(pts
-			(xy 38.1 85.09) (xy 49.53 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a01d6770-663b-4756-b2ea-7cd75c30269c")
 	)
 	(bus
 		(pts
@@ -5408,16 +5408,6 @@
 		)
 		(uuid "6f49c1a4-1055-499c-a940-7384b4a447c1")
 	)
-	(label "V0_Fused"
-		(at 38.1 85.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "883b4e0b-51be-43b5-9cc5-4954635b6197")
-	)
 	(label "V1_Fused"
 		(at 38.1 80.01 0)
 		(effects
@@ -5487,6 +5477,16 @@
 			(justify left bottom)
 		)
 		(uuid "d3d5fc35-7c08-4249-b25b-1bfb634e89ea")
+	)
+	(label "V0_Fused"
+		(at 38.1 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3f92eab-ece1-445e-95f6-0eacc2858b34")
 	)
 	(label "VC7"
 		(at 81.28 49.53 0)

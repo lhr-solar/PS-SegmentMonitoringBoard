@@ -4047,6 +4047,12 @@
 		(uuid "989aab06-5481-4d59-8dfc-78a500b4b8e2")
 	)
 	(junction
+		(at 57.15 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99bffd1e-6366-455c-b319-b032ce41b5cc")
+	)
+	(junction
 		(at 185.42 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4641,6 +4647,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 74.93) (xy 67.31 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10bdf21e-501d-4d68-b80d-af9be0a0ce41")
+	)
+	(wire
+		(pts
 			(xy 125.73 67.31) (xy 144.78 67.31)
 		)
 		(stroke
@@ -5071,7 +5087,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 102.87) (xy 212.09 102.87)
+			(xy 185.42 102.87) (xy 158.75 102.87)
 		)
 		(stroke
 			(width 0)
@@ -5198,6 +5214,16 @@
 			(type default)
 		)
 		(uuid "7b327772-5b91-4053-b94c-385e3c47b28a")
+	)
+	(wire
+		(pts
+			(xy 57.15 68.58) (xy 60.96 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cd5444d-5c9e-49c5-8f5b-7b0b9e4d5966")
 	)
 	(wire
 		(pts
@@ -5571,6 +5597,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 68.58) (xy 57.15 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3eb712d-8eda-42a8-b3aa-24fae9ce85ee")
+	)
+	(wire
+		(pts
 			(xy 238.76 80.01) (xy 241.3 80.01)
 		)
 		(stroke
@@ -5911,7 +5947,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 74.93) (xy 67.31 74.93)
+			(xy 54.61 74.93) (xy 57.15 74.93)
 		)
 		(stroke
 			(width 0)
@@ -18698,6 +18734,83 @@
 			(project "PS-SegmentMonitoringBoard"
 				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
 					(reference "F8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 60.96 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a7b31c1c-f380-4f9e-9b1b-8ec409466529")
+		(property "Reference" "#PWR022"
+			(at 60.96 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AVSS"
+			(at 65.024 69.342 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 60.96 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "047ac1f6-e646-41be-a955-880957b05620")
+		)
+		(instances
+			(project "PS-SegmentMonitoringBoard"
+				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
