@@ -3884,8 +3884,8 @@
 		)
 	)
 	(rectangle
-		(start 71.12 135.89)
-		(end 113.03 148.59)
+		(start 25.4 136.398)
+		(end 133.35 149.098)
 		(stroke
 			(width 0)
 			(type default)
@@ -3919,7 +3919,7 @@
 	)
 	(text "Test Points\n"
 		(exclude_from_sim no)
-		(at 71.374 150.622 0)
+		(at 25.146 151.384 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4587,6 +4587,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 144.78) (xy 115.57 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05e7c660-4d43-4ca3-a2a4-ba8225b8d5e5")
+	)
+	(wire
+		(pts
 			(xy 185.42 116.84) (xy 187.96 116.84)
 		)
 		(stroke
@@ -4604,6 +4614,16 @@
 			(type default)
 		)
 		(uuid "06c44f45-8fa9-43e9-b343-d7d6013a2c10")
+	)
+	(wire
+		(pts
+			(xy 62.23 144.78) (xy 62.23 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "095b1dbb-4105-4dc0-8a9d-a02aeec46942")
 	)
 	(wire
 		(pts
@@ -4797,6 +4817,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 144.78) (xy 124.46 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a938bfa-6d6e-42fe-9d1c-1468a1f6e155")
+	)
+	(wire
+		(pts
 			(xy 185.42 82.55) (xy 196.85 82.55)
 		)
 		(stroke
@@ -4914,6 +4944,16 @@
 			(type default)
 		)
 		(uuid "44fc3ede-8052-4c19-99eb-46036f944437")
+	)
+	(wire
+		(pts
+			(xy 97.79 144.78) (xy 97.79 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46e28c60-9c48-4dbc-8cd1-29118a4e5f53")
 	)
 	(wire
 		(pts
@@ -5067,7 +5107,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 143.51) (xy 100.33 146.05)
+			(xy 53.34 144.78) (xy 53.34 147.32)
 		)
 		(stroke
 			(width 0)
@@ -5087,13 +5127,13 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 102.87) (xy 158.75 102.87)
+			(xy 80.01 144.78) (xy 80.01 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5f9b2e3c-6d15-488b-ba86-073328a9756f")
+		(uuid "6061308a-2d30-4ab8-b736-f613030e6b4b")
 	)
 	(wire
 		(pts
@@ -5184,6 +5224,16 @@
 			(type default)
 		)
 		(uuid "714806c8-5e01-43cf-8ef6-9bfc97641b0e")
+	)
+	(wire
+		(pts
+			(xy 106.68 144.78) (xy 106.68 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "715f77ed-fe69-46e1-bae0-07c0b45533b0")
 	)
 	(wire
 		(pts
@@ -5377,6 +5427,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 144.78) (xy 88.9 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92d1b9bb-3c41-4f42-8672-2fef62f61902")
+	)
+	(wire
+		(pts
 			(xy 86.36 62.23) (xy 87.63 62.23)
 		)
 		(stroke
@@ -5457,7 +5517,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 143.51) (xy 87.63 146.05)
+			(xy 41.91 144.78) (xy 41.91 147.32)
 		)
 		(stroke
 			(width 0)
@@ -5634,6 +5694,16 @@
 			(type default)
 		)
 		(uuid "c679e3d7-3307-4698-b976-9aa374611160")
+	)
+	(wire
+		(pts
+			(xy 185.42 102.87) (xy 212.09 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c971db53-4224-4db3-9653-db61b632c159")
 	)
 	(wire
 		(pts
@@ -5954,6 +6024,16 @@
 			(type default)
 		)
 		(uuid "f42d86f7-0bd0-42aa-9a07-aad715944305")
+	)
+	(wire
+		(pts
+			(xy 71.12 144.78) (xy 71.12 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f55450ac-c1aa-43da-b1c7-55c52769d501")
 	)
 	(wire
 		(pts
@@ -14955,6 +15035,16 @@
 		)
 		(uuid "3ff6b4ed-d2e4-470d-a695-1afae3f22f45")
 	)
+	(label "V2"
+		(at 106.68 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "434c40a1-ccc2-4538-9a58-9554493fd1eb")
+	)
 	(label "V7"
 		(at 52.07 62.23 0)
 		(effects
@@ -15105,6 +15195,16 @@
 		)
 		(uuid "699b9c5d-e218-4169-9b82-770e60ed153f")
 	)
+	(label "V5"
+		(at 80.01 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c6648d7-fe76-4545-8256-e1d580e6200f")
+	)
 	(label "NTC1"
 		(at 191.77 80.01 0)
 		(effects
@@ -15114,6 +15214,36 @@
 			(justify left bottom)
 		)
 		(uuid "6ca69f4b-ccd1-4778-8798-e6e2ffe4fb59")
+	)
+	(label "V0"
+		(at 124.46 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74b4cc62-2312-4c46-86a7-d240ef0e5b27")
+	)
+	(label "V7"
+		(at 62.23 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "82ae70e2-7205-4ef9-96a4-7de54d9507cb")
+	)
+	(label "V3"
+		(at 97.79 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8378769b-1d7e-4988-b188-b58bb6da0d5b")
 	)
 	(label "TEMP_4"
 		(at 251.46 64.77 180)
@@ -15325,6 +15455,16 @@
 		)
 		(uuid "aa24ed9a-fbd1-4fae-8a58-be174567b325")
 	)
+	(label "V4"
+		(at 88.9 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "acd211eb-ba8e-4ca3-bcb5-58d45d694541")
+	)
 	(label "TEMP_0"
 		(at 251.46 54.61 180)
 		(effects
@@ -15436,7 +15576,7 @@
 		(uuid "ce0df315-ca96-4f1c-94bf-9713f97cf82a")
 	)
 	(label "V8"
-		(at 100.33 146.05 0)
+		(at 53.34 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15495,6 +15635,16 @@
 		)
 		(uuid "eebc3f4a-4258-4bc0-b8e0-60d756b4af5c")
 	)
+	(label "V1"
+		(at 115.57 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f15f4079-a823-4cee-ba7c-6c2d03c24039")
+	)
 	(label "VC4"
 		(at 135.89 82.55 0)
 		(effects
@@ -15514,6 +15664,16 @@
 			(justify right bottom)
 		)
 		(uuid "f3497c68-6b71-4f20-8971-d5b1ba136334")
+	)
+	(label "V6"
+		(at 71.12 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f3682268-a3dc-4b82-b5b4-6d04ff49030e")
 	)
 	(label "V4"
 		(at 46.99 92.71 180)
@@ -15536,7 +15696,7 @@
 		(uuid "f7e51cb2-2171-448f-8453-b775b5d62b26")
 	)
 	(label "TSREF"
-		(at 87.63 146.05 0)
+		(at 41.91 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15716,6 +15876,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 106.68 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "05755a13-47b4-4329-b60e-35413f568484")
+		(property "Reference" "TP9"
+			(at 109.22 140.2079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "V2"
+			(at 109.22 142.7479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+			(at 111.76 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 106.68 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0511a97-5cc0-46b6-a61a-fe5efab275d3")
+		)
+		(instances
+			(project "PS-SegmentMonitoringBoard"
+				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 187.96 123.19 0)
 		(mirror y)
@@ -15874,7 +16113,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 74.93 143.51 0)
+		(at 62.23 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15883,9 +16122,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0af7c3cf-d054-488c-aa8c-213b593cdc5f")
-		(property "Reference" "TP1"
-			(at 77.47 138.9379 0)
+		(uuid "097323d1-bd6b-4dd5-8fc1-e477664b43ea")
+		(property "Reference" "TP4"
+			(at 64.77 140.2079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15895,8 +16134,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AVSS"
-			(at 77.47 141.4779 0)
+		(property "Value" "V7"
+			(at 64.77 142.7479 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15907,7 +16146,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
-			(at 80.01 143.51 0)
+			(at 67.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15918,7 +16157,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 143.51 0)
+			(at 67.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15929,7 +16168,86 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 74.93 143.51 0)
+			(at 62.23 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea1ae68f-0e2f-4f5e-a558-24c2a1207fc1")
+		)
+		(instances
+			(project "PS-SegmentMonitoringBoard"
+				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 29.21 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0af7c3cf-d054-488c-aa8c-213b593cdc5f")
+		(property "Reference" "TP1"
+			(at 31.75 140.2079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AVSS"
+			(at 31.75 142.7479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+			(at 34.29 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 29.21 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16119,6 +16437,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 97.79 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1acbbad1-1b71-40f4-937a-4417b32e2cab")
+		(property "Reference" "TP8"
+			(at 100.33 140.2079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "V3"
+			(at 100.33 142.7479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+			(at 102.87 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 97.79 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ebc0fc5e-7b9e-45f6-a2b5-eeb053184df4")
+		)
+		(instances
+			(project "PS-SegmentMonitoringBoard"
+				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Polyfuse_Small")
 		(at 52.07 102.87 90)
 		(unit 1)
@@ -16287,7 +16684,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 74.93 143.51 0)
+		(at 29.21 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16297,7 +16694,7 @@
 		(dnp no)
 		(uuid "22e6d3d6-7523-4233-a884-aff84ac69193")
 		(property "Reference" "#PWR02"
-			(at 74.93 149.86 0)
+			(at 29.21 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16308,7 +16705,7 @@
 			)
 		)
 		(property "Value" "AVSS"
-			(at 78.994 144.272 0)
+			(at 33.274 145.542 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16318,7 +16715,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 143.51 0)
+			(at 29.21 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16329,7 +16726,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 143.51 0)
+			(at 29.21 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16340,7 +16737,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 143.51 0)
+			(at 29.21 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16454,7 +16851,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 100.33 143.51 0)
+		(at 53.34 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16465,7 +16862,7 @@
 		(fields_autoplaced yes)
 		(uuid "285f5674-0d76-4c6e-82b2-39c7de33f442")
 		(property "Reference" "TP3"
-			(at 102.87 138.9379 0)
+			(at 55.88 140.2079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16476,7 +16873,7 @@
 			)
 		)
 		(property "Value" "V8"
-			(at 102.87 141.4779 0)
+			(at 55.88 142.7479 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16487,7 +16884,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
-			(at 105.41 143.51 0)
+			(at 58.42 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16498,7 +16895,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 143.51 0)
+			(at 58.42 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16509,7 +16906,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 100.33 143.51 0)
+			(at 53.34 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17408,6 +17805,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 71.12 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "601c13b8-2736-4581-823f-367c93a1f638")
+		(property "Reference" "TP5"
+			(at 73.66 140.2079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "V6"
+			(at 73.66 142.7479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+			(at 76.2 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 71.12 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae71dd2f-ed7d-417e-9d34-6f0fb9b97413")
+		)
+		(instances
+			(project "PS-SegmentMonitoringBoard"
+				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 90.17 62.23 90)
 		(unit 1)
@@ -17720,6 +18196,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 115.57 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a33de94-79bb-4511-ae59-2b53124f3035")
+		(property "Reference" "TP10"
+			(at 118.11 140.2079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "V1"
+			(at 118.11 142.7479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+			(at 120.65 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 115.57 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94801d3d-4070-4825-8715-d75fc7cb30f4")
+		)
+		(instances
+			(project "PS-SegmentMonitoringBoard"
+				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Custom-KiCAD-Lib:BQ79616PAPR")
 		(at 149.86 26.67 0)
 		(unit 1)
@@ -17996,6 +18551,84 @@
 			(project "PS-SegmentMonitoringBoard"
 				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
 					(reference "IC1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 88.9 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7da1ce9a-1219-4587-b78d-62a356233a2c")
+		(property "Reference" "TP7"
+			(at 91.44 140.2079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "V4"
+			(at 91.44 142.748 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+			(at 93.98 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 88.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6fcc214b-4676-45ff-aed0-55814fcf98b3")
+		)
+		(instances
+			(project "PS-SegmentMonitoringBoard"
+				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -19219,7 +19852,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 87.63 143.51 0)
+		(at 41.91 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19230,7 +19863,7 @@
 		(fields_autoplaced yes)
 		(uuid "aeb3c859-c370-4580-8faf-ea80738e2a35")
 		(property "Reference" "TP2"
-			(at 90.17 138.9379 0)
+			(at 44.45 140.2079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19241,7 +19874,7 @@
 			)
 		)
 		(property "Value" "TSREF"
-			(at 90.17 141.4779 0)
+			(at 44.45 142.7479 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19252,7 +19885,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
-			(at 92.71 143.51 0)
+			(at 46.99 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19263,7 +19896,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 143.51 0)
+			(at 46.99 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19274,7 +19907,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 87.63 143.51 0)
+			(at 41.91 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19535,6 +20168,164 @@
 			(project "PS-SegmentMonitoringBoard"
 				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 124.46 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bffa6a49-3aa5-4b46-921b-3cd2ad613bf3")
+		(property "Reference" "TP11"
+			(at 127 140.2079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "V0"
+			(at 127 142.7479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+			(at 129.54 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 124.46 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c6ccbd9-1c25-450c-a30e-031fc768df0d")
+		)
+		(instances
+			(project "PS-SegmentMonitoringBoard"
+				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 80.01 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c455e62b-d1be-475d-bbb3-54e5bbd09cf7")
+		(property "Reference" "TP6"
+			(at 82.55 140.2079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "V5"
+			(at 82.55 142.7479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+			(at 85.09 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 80.01 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fedb7c3b-fead-451c-8030-cc0453ed077f")
+		)
+		(instances
+			(project "PS-SegmentMonitoringBoard"
+				(path "/f5c3f134-fd91-4d3b-aae6-719b554b2d69"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
