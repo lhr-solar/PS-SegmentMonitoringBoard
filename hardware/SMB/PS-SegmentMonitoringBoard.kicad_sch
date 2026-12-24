@@ -15781,6 +15781,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C207014"
+			(at 52.07 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1cb68baa-eddb-4358-abba-38b68525b255")
 		)
@@ -16421,6 +16432,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C106222"
+			(at 99.06 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e3f9822b-fa90-4079-bf79-c61fe573a151")
 		)
@@ -16581,6 +16603,17 @@
 			)
 		)
 		(property "P/N" "0603L050SLYR"
+			(at 52.07 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C207014"
 			(at 52.07 102.87 90)
 			(hide yes)
 			(show_name no)
@@ -16823,7 +16856,18 @@
 				)
 			)
 		)
-		(property "P/N" "GRM21BR61H106KE43L"
+		(property "P/N" "CC0603KRX7R9BB105"
+			(at 91.44 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C559769"
 			(at 91.44 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -17161,6 +17205,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C207014"
+			(at 52.07 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0d85e824-ec9c-4f30-ba6d-535f1c1d5217")
 		)
@@ -17398,6 +17453,28 @@
 				)
 			)
 		)
+		(property "P/N" "105314-1106"
+			(at 44.45 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C586245"
+			(at 44.45 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "12614466-e3ac-45bd-9fb4-1ab84a2f529d")
 		)
@@ -17577,6 +17654,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C207014"
+			(at 52.07 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d21b2f81-3c5c-4b94-a626-94d7b9e6c4ea")
 		)
@@ -17647,6 +17735,28 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x08, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 259.08 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C916266"
+			(at 259.08 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "105314-1116"
 			(at 259.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -17778,7 +17888,18 @@
 				)
 			)
 		)
-		(property "P/N" "581-TPSD475K050R0700"
+		(property "P/N" "GRM21BZ71H475KE15L"
+			(at 107.95 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C437557"
 			(at 107.95 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -17904,7 +18025,7 @@
 				)
 			)
 		)
-		(property "Value" "82"
+		(property "Value" "1k"
 			(at 90.17 64.262 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17938,6 +18059,28 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 90.17 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C21190"
+			(at 90.17 62.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "0603WAF1001T5E"
+			(at 90.17 62.23 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18352,6 +18495,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C3682338"
+			(at 149.86 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "16"
 			(uuid "e147c55c-46fd-4338-907c-4583f79f1b0b")
 		)
@@ -18710,6 +18864,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C207014"
+			(at 52.07 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d71c125d-47a6-4310-9c26-13a2e5416d94")
 		)
@@ -18860,7 +19025,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1u"
 			(at 119.888 74.168 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18904,6 +19069,17 @@
 			)
 		)
 		(property "P/N" "CL10B104KB8NNNC"
+			(at 116.84 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C1591"
 			(at 116.84 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -19005,6 +19181,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C914769"
+			(at 124.46 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e7cfd026-cdba-448e-908a-e70bbf1a8179")
 		)
@@ -19096,6 +19283,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C207014"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "30cf48cd-0760-4744-a290-ecf58e5f04e7")
 		)
@@ -19177,6 +19375,17 @@
 			)
 		)
 		(property "P/N" "0603L050SLYR"
+			(at 52.07 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C207014"
 			(at 52.07 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -19347,6 +19556,17 @@
 			)
 		)
 		(property "P/N" "0603L050SLYR"
+			(at 52.07 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C207014"
 			(at 52.07 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -19669,6 +19889,17 @@
 			)
 		)
 		(property "P/N" "CL10B104KB8NNNC"
+			(at 139.7 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C1591"
 			(at 139.7 36.83 90)
 			(hide yes)
 			(show_name no)
@@ -20073,6 +20304,28 @@
 				)
 			)
 		)
+		(property "P/N" "105313-1103"
+			(at 256.54 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C561764"
+			(at 256.54 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5f766e57-72c3-48e1-ab6d-947bf8e7526e")
 		)
@@ -20148,6 +20401,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 256.54 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C564339"
+			(at 256.54 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "105313-1102"
 			(at 256.54 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -20407,6 +20682,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C559769"
+			(at 74.93 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2d0b3edc-16ac-41ff-a7a6-933979af3a0c")
 		)
@@ -20477,6 +20763,28 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x02, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 44.45 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C841207"
+			(at 44.45 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "P/N" "105314-1104"
 			(at 44.45 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -20730,6 +21038,17 @@
 			)
 		)
 		(property "P/N" "0603L050SLYR"
+			(at 52.07 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C207014"
 			(at 52.07 77.47 90)
 			(hide yes)
 			(show_name no)

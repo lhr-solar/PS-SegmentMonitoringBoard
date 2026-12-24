@@ -2919,7 +2919,18 @@
 				)
 			)
 		)
-		(property "P/N" "RC0603FR-07200RL"
+		(property "P/N" "CRCW0603200RFKEAHP"
+			(at 109.22 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C313701"
 			(at 109.22 105.41 90)
 			(hide yes)
 			(show_name no)
@@ -3024,6 +3035,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C157603"
+			(at 144.78 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "7accef2e-b1a6-4a68-843c-baff2ec6082d")
 		)
@@ -3107,7 +3129,18 @@
 				)
 			)
 		)
-		(property "P/N" "CC0603KRX7R9BB224"
+		(property "P/N" "HMK107C7224KAHTE"
+			(at 127 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C2169715"
 			(at 127 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3198,7 +3231,18 @@
 				)
 			)
 		)
-		(property "P/N" "0603WAF1000T5E"
+		(property "P/N" "ERJPA3F1000V"
+			(at 119.38 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C441916"
 			(at 119.38 105.41 90)
 			(hide yes)
 			(show_name no)
@@ -3290,6 +3334,17 @@
 			)
 		)
 		(property "P/N" "CL10B104KB8NNNC"
+			(at 163.83 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C1591"
 			(at 163.83 111.76 0)
 			(hide yes)
 			(show_name no)

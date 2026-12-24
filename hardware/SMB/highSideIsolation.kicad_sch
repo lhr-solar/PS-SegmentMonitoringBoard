@@ -5115,6 +5115,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C6631737"
+			(at 185.42 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "fb80fde9-4940-43aa-b341-8759ab764fa0")
 		)
@@ -5219,6 +5230,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C106210"
+			(at 96.52 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "054d8f58-9798-4883-9a86-0e831b1d76ca")
 		)
@@ -5311,6 +5333,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C106210"
+			(at 96.52 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2a1d33c9-a4b7-4ed0-bfde-7e9883bb5cb9")
 		)
@@ -5391,7 +5424,18 @@
 				)
 			)
 		)
-		(property "P/N" "RC0603FR-0749R9L"
+		(property "P/N" "0603WAF510JT5E"
+			(at 110.49 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C23197"
 			(at 110.49 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -5495,6 +5539,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C21190"
+			(at 86.36 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ab4e6c00-2fc1-4b44-b5ec-63dc53f37a3e")
 		)
@@ -5585,6 +5640,17 @@
 				)
 			)
 		)
+		(property "LCSC P/N" "C14665"
+			(at 173.99 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5777860e-2a79-421d-a461-b731ff537667")
 		)
@@ -5665,7 +5731,18 @@
 				)
 			)
 		)
-		(property "P/N" "RC0603FR-0749R9L"
+		(property "P/N" "0603WAF510JT5E"
+			(at 110.49 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C23197"
 			(at 110.49 111.76 90)
 			(hide yes)
 			(show_name no)
