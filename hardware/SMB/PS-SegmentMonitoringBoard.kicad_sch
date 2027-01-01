@@ -19147,7 +19147,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "1u"
 			(at 127.508 74.168 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19190,7 +19190,7 @@
 				)
 			)
 		)
-		(property "P/N" "CC0603KRX7R7BB225"
+		(property "P/N" "CC0603KRX7R9BB105"
 			(at 124.46 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -19201,7 +19201,7 @@
 				)
 			)
 		)
-		(property "LCSC P/N" "C914769"
+		(property "LCSC P/N" "C559769"
 			(at 124.46 72.39 0)
 			(hide yes)
 			(show_name no)

@@ -77,3 +77,6 @@ Zone.Identifier
 
 # Mac specific files
 .DS_Store
+
+# Keep SMB assembly files (BOM + CPL)
+!hardware/SMB/production/*.csv
