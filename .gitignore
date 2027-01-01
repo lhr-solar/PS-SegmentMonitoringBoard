@@ -80,3 +80,7 @@ Zone.Identifier
 
 # Keep SMB assembly files (BOM + CPL)
 !hardware/SMB/production/*.csv
+
+# KiCad local history
+hardware/SMB/.history/
+hardware/SMB/.history_trim/
